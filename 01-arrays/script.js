@@ -16,7 +16,7 @@ const fourthTeacher = teachers [3];
 console.log(fourthTeacher, teachers)
 
 // 2. Sostituisci il quinto insegnante nell'array teachers con 'Patrick'
-teachers[5]= `Patrick`
+const changeTeacher = teachers.splice(4,1, "Patrick");
 console.log(teachers)
 
 
@@ -38,7 +38,7 @@ console.log(teachers)
 
 // 7. Trova l'indice dell'insegnante 'Lewis' nell'array teachers
 // e salvalo nella variabile lewisIndex
-const lewisIndex = teachers.indexOf (`Patrick`);
+const lewisIndex = teachers.indexOf (`Lewis`);
 console.log(lewisIndex)
 
 // 8. Verifica se l'array teachers è vuoto
